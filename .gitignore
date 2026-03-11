@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+coverage/
+*.js
+*.d.ts
+*.js.map
+!examples/*.ts
